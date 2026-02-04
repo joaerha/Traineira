@@ -155,7 +155,7 @@
     <section id="contacto" class="container" style="background: #0b0d17;">
         <h2>Contacto Comercial</h2>
         <div class="contact-box">
-            <form action="https://formspree.io/f/XXXXXX" method="POST">
+            <form action="https://formspree.io/f/xqelpkkz" method="POST">
                 <input type="text" name="name" placeholder="Nome Completo" required>
                 <input type="email" name="email" placeholder="Email de Contacto" required>
                 <textarea name="message" rows="4" placeholder="Assunto (Patrocínio, Media, Eventos...)" required></textarea>
